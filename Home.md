@@ -7,3 +7,6 @@ The wiki is still a major work in process and therefore far from being complete.
 |English Documentation|Deutsche Dokumentation|
 |---|---|
 |No pages yet|Noch keine Einträge|
+
+## Support
+Support for Board3 Portal can be found at www.board3.de or on [www.phpbb.com](http://www.phpbb.com/community/viewtopic.php?f=70&t=2131824/).
