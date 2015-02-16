@@ -1,0 +1,6 @@
+[Home](https://github.com/board3/Board3-Portal/wiki)
+### English Documentation
+* [Installing Board3 Portal 2.1.x in phpBB 3.1.x](https://github.com/board3/Board3-Portal/wiki/Installing-Board3-Portal-2.1.x-in-phpBB-3.1.x)
+
+### Deutsche Dokumentation
+* [Board3 Portal 2.1.x in phpBB 3.1.x installieren](https://github.com/board3/Board3-Portal/wiki/Board3-Portal-2.1.x-in-phpBB-3.1.x-installieren)
