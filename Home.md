@@ -7,6 +7,7 @@ The wiki is still a major work in process and therefore far from being complete.
 |English Documentation|Deutsche Dokumentation|
 |---|---|
 |[Installing Board3 Portal 2.1.x in phpBB 3.1.x](https://github.com/board3/Board3-Portal/wiki/Installing-Board3-Portal-2.1.x-in-phpBB-3.1.x)|[Board3 Portal 2.1.x in phpBB 3.1.x installieren](https://github.com/board3/Board3-Portal/wiki/Board3-Portal-2.1.x-in-phpBB-3.1.x-installieren)|
+|[[How To] Create a module for Board3 Portal 2.1.x](https://github.com/board3/Board3-Portal/wiki/%5BHow-To%5D-Create-a-module-for-Board3-Portal-2.1.x)| |
 
 ## Support
 Support for Board3 Portal can be found at www.board3.de or on [www.phpbb.com](http://www.phpbb.com/community/viewtopic.php?f=70&t=2131824/).
