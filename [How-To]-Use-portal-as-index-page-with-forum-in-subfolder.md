@@ -1,4 +1,4 @@
-**This currently still results in invalid paths to module images in the portal. Please refrain from using this on a live board.**
+**This results in invalid paths to module images in the portal prior to version 2.1.0.**
 
 ### Step 1
 Copy phpBB's `app.php` to your websites root folder. For example from `example.com/forum/app.php` to `example.com/app.php`. **Do not delete the old `app.php`!**
