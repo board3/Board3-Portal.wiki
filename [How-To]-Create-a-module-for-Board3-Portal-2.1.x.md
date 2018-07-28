@@ -1,4 +1,4 @@
-###Introduction
+### Introduction
 
 Due to several changes in the extension system and the way Board3 Portal loads modules, the module system had to be overhauled and partially reworked for Board3 Portal 2.1.x.
 As a result of this, modules for Board3 Portal 2.0.x will no longer work for 2.1.x.
@@ -6,7 +6,7 @@ As a result of this, modules for Board3 Portal 2.0.x will no longer work for 2.1
 The new system does also have some perks that previously didn't exist. While one previously had to copy the modules into the Board3 Portal folders, they can be used as extensions now.
 This means that the Board3 Portal module itself will be a phpBB extension.
 
-###Setting up the extension
+### Setting up the extension
 
 In this example, we'll create a Weather module for Board3 Portal 2.1.x.
 
@@ -46,7 +46,7 @@ It needs to be located at `marc/b3pweather/composer.json`
 
 In addition to this file, we'll also need a services.yml that tells phpBB about our module's class. It needs to be created at `marc/b3pweather/config/services.yml`. We'll create the actual content of this file a little bit further down.
 
-###Creating a module file
+### Creating a module file
 After having created the basic extension structure for our module, we can start with creating a new module files. Generally speaking, we could put this file anywhere inside our extension structure as long as it's located somewhere inside the `marc/b3pweather` folder. In this case, we'll put the module file at the location `marc/b3pweather/weather.php`.
 In order to have a basic structure, we'll be using the rather simple clock module as our base file:
 ```
@@ -415,7 +415,7 @@ class weather extends \board3\portal\modules\module_base
 }
 ```
 
-###Creating the module language file
+### Creating the module language file
 After we have finished creating the module itself, we can now create the needed language file. English language files will need to be added to `marc/b3pweather/language/en/weather.php` as specified above.
 The needed language variables include the module title, the entries for the settings, and the explain strings of the settings. Explain strings will have the same name as the language variable of the setting plus an appended `_EXP`, e.g. `MARC_B3P_WEATHER_PLZ_EXP`.
 For this module, the language file should have the following content:
@@ -464,7 +464,7 @@ $lang = array_merge($lang, array(
 ));
 ```
 
-###Adding the HTML file
+### Adding the HTML file
 Of course we'll also have to add the HTML file we specified in our module. For prosilver, this needs to be at `marc/b3pweather/styles/prosilver/template/marc_b3p_weather_side.html`. You can also use `styles/all/` instead of the prosilver folder if you want to use the same template for all styles.
 ```
 {$LR_BLOCK_H_L}<!-- IF $S_BLOCK_ICON --><img src="{$IMAGE_SRC}" width="{$IMAGE_WIDTH}" height="{$IMAGE_HEIGHT}" alt="" />&nbsp;<!-- ENDIF -->{$TITLE}{$LR_BLOCK_H_R}
@@ -478,7 +478,7 @@ Of course we'll also have to add the HTML file we specified in our module. For p
 {$LR_BLOCK_F_L}{$LR_BLOCK_F_R}
 ```
 
-###Adding the content to services.yml for loading the module
+### Adding the content to services.yml for loading the module
 Now that we're done with our basic module, we'll have to properly add the module class to services.yml. services.yml needs to be located at `marc/b3pweather/config/services.yml`.
 We'll first add the basic service info to this file:
 ```
@@ -503,5 +503,5 @@ services:
             - { name: board3.portal.module }
 ```
 
-###Enabling the module
+### Enabling the module
 After the `marc/b3pweather` folder has been copied to the `ext/` folder of phpBB, you can enable the module as an extension in the ACP. The newly added module will appear in the "Add module" drop-down list and you'll be able to add the module.
