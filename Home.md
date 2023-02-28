@@ -1,5 +1,5 @@
 Welcome to the Board3 Portal wiki!
-Board Portal 2.1.x is a second generation portal for phpBB 3.1.x. It adds a portal with several blocks to your forum. You can change the settings, move the blocks, add new blocks and more in the ACP.
+Board Portal 2.3.x is a second generation portal for phpBB 3.2.x and 3.3.x. It adds a portal with several blocks to your forum. You can change the settings, move the blocks, add new blocks and more in the ACP.
 
 The wiki is still a major work in process and therefore far from being complete.
 
